@@ -18,6 +18,8 @@ from extract_utils.fixups_blob import (
 )
 
 namespace_imports = [
+    'device/xiaomi/msm8998-common',
+    'hardware/qcom-caf/common/libqti-perfd-client',
     'vendor/xiaomi/msm8998-common',
 ]
 
@@ -32,7 +34,6 @@ module = ExtractUtilsModule(
     'sagit',
     'xiaomi',
     blob_fixups=blob_fixups,
-    check_elf=False,
     namespace_imports=namespace_imports,
 )
 
