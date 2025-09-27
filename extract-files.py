@@ -67,8 +67,6 @@ def _ion_legacy_blob_fixup(syms: tuple[str, ...]) -> blob_fixup:
 
 
 blob_fixups: blob_fixups_user_type = {
-    'vendor/etc/sensors/hals.conf': blob_fixup()
-        .regex_replace('sensors.elliptic.so\n', ''),
     'vendor/lib64/libgf_ca.so': _ion_legacy_blob_fixup(('__open_2', 'ioctl')),
     'vendor/lib64/libgf_hal.so': blob_fixup()
         .remove_needed('libpowermanager.so'),
