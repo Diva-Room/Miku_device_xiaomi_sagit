@@ -21,6 +21,9 @@ DEVICE_PATH := device/xiaomi/sagit
 
 # Kernel
 TARGET_KERNEL_CONFIG += vendor/xiaomi/sagit.config
+BOARD_VENDOR_KERNEL_MODULES_LOAD += \
+    tfa98xx_dlkm.ko \
+    peelir.ko
 
 # Assert
 TARGET_OTA_ASSERT_DEVICE := sagit
