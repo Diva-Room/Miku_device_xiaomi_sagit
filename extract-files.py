@@ -72,6 +72,9 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/libgf_ca.so': _ion_legacy_blob_fixup(('__open_2', 'ioctl')),
     'vendor/lib64/libgf_hal.so': blob_fixup()
         .remove_needed('libpowermanager.so'),
+    'vendor/lib64/hw/fingerprint.fpc.msm8998.so': _ion_legacy_blob_fixup(
+        ('open', '__open_2', 'ioctl')
+    ),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
